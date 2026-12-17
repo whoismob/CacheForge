@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+ <title id="title">CacheForge</title>
+ <desc id="description">Stacked teal tiles with carved CF. A shared-map builder for Halo 3.</desc>
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d2028"/><stop offset="1" stop-color="#09151b"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#66e2ce" stroke-opacity=".11"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="260" rx="25"/></clipPath>
+ </defs>
+ <g clip-path="url(#frame)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect x="810" width="390" height="260" fill="url(#grid)"/>
+  <path d="M1200 30 1040 119 1172 193 1200 177M1200 74 1120 119 1200 165M966 98 1036 137 1104 98 1036 59Z" stroke="#55e6ce" stroke-width="3" opacity=".25" fill="none"/>
+  <rect x="1" y="1" width="1198" height="258" rx="24" fill="none" stroke="#28505a" stroke-width="2"/>
+  <path d="M252 55H300" stroke="#4ce1c5" stroke-width="4" stroke-linecap="round"/>
+  <text x="252" y="89" fill="#53e8cc" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT RECLAIMER UTILITY</text>
+  <text x="247" y="164" fill="#f0fffb" font-family="Arial, sans-serif" font-size="77" font-weight="700" letter-spacing="-3">CacheForge</text>
+  <text x="252" y="207" fill="#a5c7cc" font-family="Arial, sans-serif" font-size="29">Shared-map builder for Halo 3</text>
+  <svg x="53" y="53" width="158" height="158" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CacheForge, squared CF carved along a stack of maps">
+  <defs><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#142B34"/><stop offset="1" stop-color="#08181F"/></linearGradient><linearGradient id="mint" x2="1" y2="1"><stop stop-color="#ADFFED"/><stop offset="1" stop-color="#28D8B4"/></linearGradient></defs>
+  <rect x="4" y="4" width="120" height="120" rx="25" fill="url(#tile)" stroke="#294752" stroke-width="2"/>
+  <path fill="#27716F" d="M13 93 25 86 64 107 103 86 115 93 64 121Z"/><path fill="#169D92" d="M13 73 25 66 64 87 103 66 115 73 64 101Z"/>
+  <path fill="url(#mint)" fill-rule="evenodd" d="M13 50 64 20 115 50 64 81Z M33.33 58.32 52.47 47.01 56.83 49.63 44.29 57.04 52.03 61.68 64.57 54.27 68.93 56.89 49.79 68.2Z M57.75 43.89 78.21 31.8 82.57 34.42 68.71 42.61 71.13 44.06 82.35 37.43 86.7 40.04 75.48 46.67 80.81 49.87 74.21 53.77Z"/>
+</svg>
+ </g>
+</svg>
